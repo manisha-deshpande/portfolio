@@ -30,7 +30,7 @@ class Skills extends Component {
       var sectionName = this.props.resumeBasicInfo.section_name.skills;
       for (let category in this.props.sharedSkills.icons) {
         let skills = this.props.sharedSkills.icons[category];
-        content.push(this.renderSkillSection(category, skills));
+        content.push(<React.Fragment key={category}>{this.renderSkillSection(category, skills)}</React.Fragment>);
       }
     }
 

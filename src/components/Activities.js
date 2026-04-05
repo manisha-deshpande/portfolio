@@ -37,7 +37,7 @@ class Activities extends Component {
               color: "#fff",
               textAlign: "center",
             }}
-            icon={<a href={work.org_url} title="Click to visit org↗️" target="_blank"><img src={work.logo_url} alt="Company Logo" style={{ width: "100%", height: "100%" }} /></a>}
+            icon={<a href={work.org_url} title="Click to visit org↗️" target="_blank" rel="noreferrer"><img src={work.logo_url} alt="Company Logo" style={{ width: "100%", height: "100%" }} /></a>}
             key={i}
           >
             <div style={{ textAlign: "left", marginBottom: "4px" }}>
@@ -66,8 +66,8 @@ class Activities extends Component {
       <section id="activities" className="pb-5">
         <div className="col-md-12 mx-auto">
           <div className="col-md-12">
-            <h1 className="section-title" style={{ color: "black" }}>
-              <span className="text-black" style={{ textAlign: "center" }}>
+            <h1 className="section-title">
+              <span style={{ textAlign: "center" }}>
                 {sectionName}
               </span>
             </h1>

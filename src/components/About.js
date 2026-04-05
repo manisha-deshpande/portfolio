@@ -3,7 +3,6 @@ import { Icon } from "@iconify/react";
 import javaIcon from "@iconify/icons-logos/java";
 import angularIcon from "@iconify/icons-logos/angular-icon";
 import pythonIcon from "@iconify/icons-logos/python";
-import scrollToSection from "./NavBar.js"
 
 class About extends Component {
 
@@ -22,7 +21,7 @@ class About extends Component {
     return (
       <section id="about">
         <div className="col-md-12">
-          <h1 style={{ color: "black" }}>
+          <h1 className="section-title">
             <span>{sectionName}</span>
           </h1>
           <div className="row center mx-auto mb-5">
@@ -32,7 +31,7 @@ class About extends Component {
                   <img
                     height="250px"
                     src={profilepic}
-                    alt="Avatar placeholder"
+                    alt="Manisha Deshpande"
                   />
                   <Icon
                     icon={javaIcon}
@@ -93,11 +92,6 @@ class About extends Component {
                     <p>
                       {aboutPart3}
                     </p>
-                    <br/>
-                    <br/>
-                    {/* <span style={{ cursor: "pointer", color: "blue" }} onClick={() => {scrollToSection("education")}}>
-                      Click here to know my academic qualifications
-                    </span> */}
                   </div>
                 </div>
               </div>

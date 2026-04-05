@@ -50,7 +50,7 @@ class Events extends Component {
     return (
       <section id="events">
         <div className="col-md-12">
-          <h1 className="section-title" style={{ color: "black" }}>
+          <h1 className="section-title">
             <span>{sectionName}</span>
           </h1>
           <div className="col-md-11 mx-auto">

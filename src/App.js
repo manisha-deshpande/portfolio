@@ -1,5 +1,4 @@
 import React, { Component } from "react";
-import $ from "jquery";
 import "./App.scss";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
@@ -17,7 +16,6 @@ class App extends Component {
   constructor(props) {
     super();
     this.state = {
-      foo: "bar",
       resumeData: {},
       sharedData: {},
     };
@@ -55,32 +53,27 @@ class App extends Component {
   }
 
   loadResumeFromPath(path) {
-    $.ajax({
-      url: path,
-      dataType: "json",
-      cache: false,
-      success: function (data) {
+    fetch(path)
+      .then((response) => response.json())
+      .then((data) => {
         this.setState({ resumeData: data });
-      }.bind(this),
-      error: function (xhr, status, err) {
-        alert(err);
-      },
-    });
+      })
+      .catch((err) => {
+        console.error("Failed to load resume data:", err);
+      });
   }
 
   loadSharedData() {
-    $.ajax({
-      url: `portfolio_shared_data.json`,
-      dataType: "json",
-      cache: false,
-      success: function (data) {
-        this.setState({ sharedData: data });
-        document.title = `${this.state.sharedData.basic_info.name}`;
-      }.bind(this),
-      error: function (xhr, status, err) {
-        alert(err);
-      },
-    });
+    fetch("portfolio_shared_data.json")
+      .then((response) => response.json())
+      .then((data) => {
+        this.setState({ sharedData: data }, () => {
+          document.title = data.basic_info.name;
+        });
+      })
+      .catch((err) => {
+        console.error("Failed to load shared data:", err);
+      });
   }
 
   render() {

@@ -1,8 +1,8 @@
 {
     "basic_info": {
       "description_header": "👋 Hi, I'm Manisha",
-      "description": "🎓 I've just wrapped up my Master's in Software Engineering at Arizona State University, building on my Computer Science roots from PES University.",
-      "descriptionline2": "🖥️ My journey through academia and 3 enriching years at Akamai Technologies has sharpened my knack for crafting innovative software solutions that enhance user experiences and streamline operations.",
+      "description": "🎓 I hold a Master's in Software Engineering from Arizona State University and a Bachelor's in Computer Science from PES University.",
+      "descriptionline2": "🖥️ With over 3 years of industry experience at Akamai Technologies and a strong academic foundation, I specialize in crafting scalable software solutions that enhance user experiences and streamline operations.",
       "descriptionline3": "💕 I'm passionate about turning complex challenges into seamless solutions, making technology work smarter and lives easier. Let's build something amazing together! 💜",
       "section_name": {
         "about": "About me",
@@ -178,7 +178,7 @@
         "highlights": [
           {
             "date": "2017-2018",
-            "description": "Awarded the Prof. CNR Rao Merit Seholarship for claiming a spot in the top 20% performers in the CS Department."
+            "description": "Awarded the Prof. CNR Rao Merit Scholarship for claiming a spot in the top 20% performers in the CS Department."
           },
           {
             "date": "2016-2018",
@@ -433,6 +433,6 @@
       }
     ],
     "skills" : {
-      "overview" : "With a toolbox filled with advanced programming languages and technologies such as Java, Python, Angular, and React, coupled with deep expertise in cloud computing and data science, I am equipped to tackle complex software challenges. My approach is always guided by the latest in agile practices, continuous integration, and robust testing methodologies to ensure excellence in every project."
+      "overview" : "Equipped with a versatile skill set spanning Java, Python, TypeScript, Angular, and React, along with expertise in cloud computing and data science, I thrive on solving complex software challenges. My approach combines agile practices, continuous integration, and rigorous testing methodologies to deliver high-quality, scalable solutions."
     }
   }
