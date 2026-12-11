@@ -1,9 +1,9 @@
 {
     "basic_info": {
-      "description_header": "👋 Hi, I'm Manisha",
-      "description": "🎓 I've just wrapped up my Master's in Software Engineering at Arizona State University, building on my Computer Science roots from PES University.",
-      "descriptionline2": "🖥️ My journey through academia and 3 enriching years at Akamai Technologies has sharpened my knack for crafting innovative software solutions that enhance user experiences and streamline operations.",
-      "descriptionline3": "💕 I'm passionate about turning complex challenges into seamless solutions, making technology work smarter and lives easier. Let's build something amazing together! 💜",
+      "description_header": "Hi, I'm Manisha",
+      "description": "I'm a Backend and Distributed Systems Software Development Engineer with over 5 years of experience building cloud database infrastructure, high-throughput services, reliable APIs, and full-stack frameworks.",
+      "descriptionline2": "I currently work on Amazon Aurora relational databases at AWS, building data sharding services and improving PostgreSQL compatibility and performance. I also build AI-powered tools that automate testing and validation. Previously, I built pricing and product platforms at Akamai Technologies, and I hold an M.S. in Software Engineering from Arizona State University.",
+      "descriptionline3": "Outside of work, I enjoy exploring restaurants and trying new recipes, spending time in parks with my dog, and learning several languages.",
       "section_name": {
         "about": "About me",
         "projects": "Projects",
@@ -193,6 +193,38 @@
     ],
     "experience": [
       {
+        "company": "Amazon Web Services (AWS)",
+        "org_url": "https://aws.amazon.com/",
+        "title": "Software Dev Engineer - Distributed Data and Transaction Management",
+        "years": "Jul '24 - Present",
+        "location": "Seattle, WA, USA",
+        "mainTech": [
+          "Rust",
+          "Java",
+          "C"
+        ],
+        "technologies": [
+          "Aurora Relational Databases",
+          "Distributed Systems",
+          "Query Performance",
+          "Open Source",
+          "On-call",
+          "AI Agent Skills"
+        ],
+        "logo_icon": "devicon-amazonwebservices-plain",
+        "description": "Backend and distributed systems engineer on Amazon Aurora relational databases. My work covers building data sharding services for database cluster groups, developing SQL compatibility features for PostgreSQL, including Babelfish for Aurora PostgreSQL, with 44 merged [open source](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql) pull requests, and improving database performance. Day to day, I work in Scrum: sprint planning, backlog refinement, stand-ups, sprint reviews and retrospectives in Jira, plus code and design reviews, release validation, bug triage, on-call rotations, operational investigations, security reviews, and mentoring new engineers.",
+        "highlights": [
+          {
+            "date": "2026",
+            "description": "Designed a persistent cache that works across user sessions, cutting the wait on first use by 99% and saving time when many people use the system at once."
+          },
+          {
+            "date": "2026",
+            "description": "Built AI agent skills that automate testing and validation. Teammates adopted them, and I mentored an intern on AI-assisted performance tooling."
+          }
+        ]
+      },
+      {
         "company": "Akamai Technologies",
         "org_url": "https://www.akamai.com/",
         "title": "Software Engineer II",
@@ -276,7 +308,7 @@
     "activities": [
       {
         "company": "Arizona State University",
-        "title": "Graduate Services Assistant - CSE180",
+        "title": "Graduate Services Assistant - Computer Literacy",
         "org_url": "https://scai.engineering.asu.edu/",
         "years": "Jan '24 - May '24",
         "mainTech": [

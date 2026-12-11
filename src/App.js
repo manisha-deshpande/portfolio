@@ -12,6 +12,12 @@ import Skills from "./components/Skills";
 import Events from "./components/Events";
 import NavBar from './components/NavBar';
 
+// Header flags. Set `show` to true or false to choose which flag appears.
+const languageFlags = [
+  { icon: "twemoji-flag-for-flag-united-states", show: true },
+  { icon: "twemoji-flag-for-flag-india", show: true },
+];
+
 class App extends Component {
 
   constructor(props) {
@@ -23,35 +29,9 @@ class App extends Component {
     };
   }
 
-  applyPickedLanguage(pickedLanguage, oppositeLangIconId) {
-    this.swapCurrentlyActiveLanguage(oppositeLangIconId);
-    document.documentElement.lang = pickedLanguage;
-    var resumePath =
-      document.documentElement.lang === window.$primaryLanguage
-        ? `res_primaryLanguage.json`
-        : `res_secondaryLanguage.json`;
-    this.loadResumeFromPath(resumePath);
-  }
-
-  swapCurrentlyActiveLanguage(oppositeLangIconId) {
-    var pickedLangIconId =
-      oppositeLangIconId === window.$primaryLanguageIconId
-        ? window.$secondaryLanguageIconId
-        : window.$primaryLanguageIconId;
-    document
-      .getElementById(pickedLangIconId)
-      .removeAttribute("filter", "brightness(40%)");
-    document
-      .getElementById(oppositeLangIconId)
-      .setAttribute("filter", "brightness(40%)");
-  }
-
   componentDidMount() {
     this.loadSharedData();
-    this.applyPickedLanguage(
-      window.$primaryLanguage,
-      window.$secondaryLanguageIconId
-    );
+    this.loadResumeFromPath("res_primaryLanguage.json");
   }
 
   loadResumeFromPath(path) {
@@ -98,38 +78,16 @@ class App extends Component {
       <div>
         <Header sharedData={this.state.sharedData.basic_info} />
         <div className="col-md-12 mx-auto text-center language">
-          <div
-            onClick={() =>
-              this.applyPickedLanguage(
-                window.$primaryLanguage,
-                window.$secondaryLanguageIconId
-              )
-            }
-            style={{ display: "inline" }}
-          >
-            <span
-              className="iconify language-icon mr-5"
-              data-icon="twemoji-flag-for-flag-united-states"
-              data-inline="false"
-              id={window.$primaryLanguageIconId}
-            ></span>
-          </div>
-          <div
-            onClick={() =>
-              this.applyPickedLanguage(
-                window.$secondaryLanguage,
-                window.$primaryLanguageIconId
-              )
-            }
-            style={{ display: "inline" }}
-          >
-            <span
-              className="iconify language-icon"
-              data-icon="twemoji-flag-for-flag-india"
-              data-inline="false"
-              id={window.$secondaryLanguageIconId}
-            ></span>
-          </div>
+          {languageFlags
+            .filter((flag) => flag.show)
+            .map((flag) => (
+              <span
+                key={flag.icon}
+                className="iconify language-icon mx-3"
+                data-icon={flag.icon}
+                data-inline="false"
+              ></span>
+            ))}
         </div>
         <NavBar sections={sections} />
         <About

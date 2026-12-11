@@ -52,7 +52,7 @@ class Experience extends Component {
               color: "#fff",
               textAlign: "center",
             }}
-            icon={<a href={work.org_url} title="Click to visit org↗️" target="_blank"><img src={work.logo_url} alt="Company Logo" style={{ width: "100%", height: "100%" }} /></a>}
+            icon={<a href={work.org_url} title="Click to visit org↗️" target="_blank">{work.logo_url ? <img src={work.logo_url} alt="Company Logo" style={{ width: "100%", height: "100%" }} /> : <i className={work.logo_icon} style={{ fontSize: "200%", color: "#fff" }}></i>}</a>}
             key={i}
             onTimelineElementClick={() => workDetailsModalShow(work)}
           >

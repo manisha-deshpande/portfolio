@@ -58,6 +58,11 @@
             "name": "SQL",
             "class": "devicon-mysql-plain",
             "level": "80"
+          },
+          {
+            "name": "Rust",
+            "class": "devicon-rust-plain",
+            "level": "85"
           }
         ],
         "Frameworks": [
@@ -99,6 +104,11 @@
           {
             "name": "JUnit",
             "class": "devicon-junit-plain",
+            "level": "80"
+          },
+          {
+            "name": "pytest",
+            "class": "devicon-pytest-plain",
             "level": "80"
           }
         ],
@@ -146,6 +156,62 @@
           {
             "name": "TDD (Test)",
             "class": "fa fa-light fa-check-double",
+            "level": "80"
+          }
+        ],
+        "AI": [
+          {
+            "name": "AI Skills",
+            "class": "fa fa-puzzle-piece",
+            "level": "85"
+          },
+          {
+            "name": "Agents",
+            "class": "fa fa-robot",
+            "level": "85"
+          },
+          {
+            "name": "LLMs",
+            "class": "fa fa-brain",
+            "level": "80"
+          },
+          {
+            "name": "MCP Tools",
+            "class": "fa fa-plug",
+            "level": "80"
+          }
+        ],
+        "Databases": [
+          {
+            "name": "PostgreSQL",
+            "class": "devicon-postgresql-plain",
+            "level": "90"
+          },
+          {
+            "name": "MySQL",
+            "class": "devicon-mysql-plain",
+            "level": "85"
+          },
+          {
+            "name": "T-SQL",
+            "class": "devicon-microsoftsqlserver-plain",
+            "level": "85"
+          },
+          {
+            "name": "Aurora Relational Databases",
+            "class": "fa fa-database",
+            "level": "85"
+          }
+        ],
+        "Cloud & Linux": [
+          {
+            "name": "AWS",
+            "class": "devicon-amazonwebservices-plain",
+            "level": "85"
+          },
+          {
+            "name": "Linux",
+            "class": "devicon-linux-plain",
             "level": "80"
           }
         ]

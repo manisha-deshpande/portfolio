@@ -1,6 +1,26 @@
 import React, { Component } from "react";
 import { Modal, Container, Row, Col, Badge } from "react-bootstrap";
 
+// Renders "[text](url)" as a link on that text only; everything else stays plain text.
+function renderWithLinks(text) {
+  if (!text) return text;
+  const parts = [];
+  const pattern = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
+  let last = 0;
+  let match;
+  while ((match = pattern.exec(text)) !== null) {
+    if (match.index > last) parts.push(text.slice(last, match.index));
+    parts.push(
+      <a key={match.index} href={match[2]} target="_blank" rel="noreferrer">
+        {match[1]}
+      </a>
+    );
+    last = match.index + match[0].length;
+  }
+  if (last < text.length) parts.push(text.slice(last));
+  return parts;
+}
+
 class ExperienceDetailsModal extends Component {
   render() {
     let title = "",
@@ -10,6 +30,7 @@ class ExperienceDetailsModal extends Component {
       description = "",
       highlights = [],
       logo_url = "",
+      logo_icon = "",
       mainTech = [],
       technologies = [];
 
@@ -22,6 +43,7 @@ class ExperienceDetailsModal extends Component {
         description,
         highlights,
         logo_url,
+        logo_icon,
         mainTech,
         technologies,
       } = this.props.data);
@@ -39,13 +61,17 @@ class ExperienceDetailsModal extends Component {
           <Container fluid>
             <Row>
               <Col xs={12} sm={2}>
-                <img
-                  src={logo_url}
-                  alt={company}
-                  className="company-logo rounded-circle"
-                  height="60"
-                  width="60"
-                />
+                {logo_url ? (
+                  <img
+                    src={logo_url}
+                    alt={company}
+                    className="company-logo rounded-circle"
+                    height="60"
+                    width="60"
+                  />
+                ) : (
+                  <i className={logo_icon} style={{ fontSize: "300%" }}></i>
+                )}
               </Col>
               <Col xs={7} sm={7}>
                 <h3 className="text-left">{title}</h3>
@@ -62,7 +88,7 @@ class ExperienceDetailsModal extends Component {
           <Container fluid>
             <Row>
               <Col>
-                <p className="modal-description">{description}</p>
+                <p className="modal-description">{renderWithLinks(description)}</p>
               </Col>
             </Row>
             {highlights && highlights.length > 0 && (

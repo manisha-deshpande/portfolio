@@ -81,7 +81,7 @@ class About extends Component {
                     }}
                   >
                     <br />
-                    <span className="wave">{hello} : </span>
+                    <span className="wave">{hello}</span>
                     <br />
                     <br />
                     <p>
