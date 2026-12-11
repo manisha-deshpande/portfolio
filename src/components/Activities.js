@@ -77,6 +77,7 @@ class Activities extends Component {
           <VerticalTimeline>
             {work}
             <VerticalTimelineElement
+              contentStyle={{ display: "none" }}
               iconStyle={{
                 background: "#AE944F",
                 color: "#fff",

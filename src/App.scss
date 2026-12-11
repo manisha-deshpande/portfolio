@@ -65,11 +65,20 @@ header {
 }
 
 .skills-tile {
+	position: relative;
 	background-color: transparentize(#F8F5F4, 0.95);
 	padding: 10px 10px 5px 10px;
 	width: 80px;
 	margin: 5px 3px 15px 3px;
 	border-radius: 8px;
+}
+
+.skill-top {
+	position: absolute;
+	top: 4px;
+	right: 6px;
+	font-size: 11px;
+	color: #3CC26B;
 }
 
 .language {
@@ -279,6 +288,62 @@ header h1 {
 #education .vertical-timeline-element--work:hover {
 	transform: translateY(-5px);
 	cursor: pointer;
+}
+
+/* Same card shadow as the project cards, on every timeline section */
+#resume .vertical-timeline-element-content,
+#education .vertical-timeline-element-content,
+#activities .vertical-timeline-element-content {
+	box-shadow: 0 4px 6px rgba(0, 0, 0, .3) !important;
+	transition: box-shadow .2s linear;
+}
+
+#resume .vertical-timeline-element--work:hover .vertical-timeline-element-content,
+#education .vertical-timeline-element--work:hover .vertical-timeline-element-content,
+#activities .vertical-timeline-element--work:hover .vertical-timeline-element-content {
+	box-shadow: 0 10px 20px rgba(0, 0, 0, .7) !important;
+}
+
+/* Subtle "view more" cue: three dots, label appears on hover */
+.card-more {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	margin-top: 14px;
+	height: 20px;
+	color: #AE944F;
+}
+
+.card-more-dots {
+	display: inline-flex;
+	gap: 4px;
+}
+
+.card-more-dots i {
+	display: block;
+	width: 5px;
+	height: 5px;
+	border-radius: 50%;
+	background: #AE944F;
+	opacity: .7;
+}
+
+.card-more-label {
+	max-width: 0;
+	opacity: 0;
+	overflow: hidden;
+	white-space: nowrap;
+	margin-left: 0;
+	font-size: 12px;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	transition: max-width .3s ease, opacity .3s ease, margin-left .3s ease;
+}
+
+.vertical-timeline-element--work:hover .card-more-label {
+	max-width: 140px;
+	opacity: 1;
+	margin-left: 8px;
 }
  
 @media only screen and (max-width: 1170px) {

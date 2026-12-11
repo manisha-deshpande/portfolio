@@ -73,6 +73,10 @@ class Experience extends Component {
               {work.company}
             </h4>
             <div style={{ textAlign: "left", marginTop: "15px" }}>{tech}</div>
+            <div className="card-more" aria-hidden="true">
+              <span className="card-more-dots"><i></i><i></i><i></i></span>
+              <span className="card-more-label">View more <i className="fas fa-arrow-right"></i></span>
+            </div>
           </VerticalTimelineElement>
         );
       });
@@ -93,6 +97,7 @@ class Experience extends Component {
           <VerticalTimeline>
             {works}
             <VerticalTimelineElement
+              contentStyle={{ display: "none" }}
               iconStyle={{
                 background: "#AE944F",
                 color: "#fff",

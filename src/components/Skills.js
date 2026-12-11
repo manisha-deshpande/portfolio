@@ -15,6 +15,9 @@ class Skills extends Component {
                       {skill.name}
                     </p>
                   </i>
+                  {skill.top && (
+                    <i className="fas fa-arrow-up skill-top" title="Strongest skill" aria-label="Strongest skill"></i>
+                  )}
                 </div>
               </span>
             </li>

@@ -199,28 +199,64 @@
         "years": "Jul '24 - Present",
         "location": "Seattle, WA, USA",
         "mainTech": [
-          "Rust",
-          "Java",
-          "C"
+          "C",
+          "PostgreSQL",
+          "Rust"
         ],
         "technologies": [
-          "Aurora Relational Databases",
-          "Distributed Systems",
-          "Query Performance",
-          "Open Source",
-          "On-call",
+          "MySQL",
+          "SQL Server",
+          "Babelfish",
+          "Java",
+          "AWS Aurora RDS",
+          "Amazon EC2",
+          "Amazon VPC",
+          "CloudWatch",
+          "Linux",
           "AI Agent Skills"
         ],
         "logo_icon": "devicon-amazonwebservices-plain",
         "description": "Backend and distributed systems engineer on Amazon Aurora relational databases. My work covers building data sharding services for database cluster groups, developing SQL compatibility features for PostgreSQL, including Babelfish for Aurora PostgreSQL, with 44 merged [open source](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql) pull requests, and improving database performance. Day to day, I work in Scrum: sprint planning, backlog refinement, stand-ups, sprint reviews and retrospectives in Jira, plus code and design reviews, release validation, bug triage, on-call rotations, operational investigations, security reviews, and mentoring new engineers.",
         "highlights": [
           {
-            "date": "2026",
+            "date": "Jul '24 - Present",
             "description": "Designed a persistent cache that works across user sessions, cutting the wait on first use by 99% and saving time when many people use the system at once."
           },
           {
-            "date": "2026",
+            "date": "Jul '24 - Present",
             "description": "Built AI agent skills that automate testing and validation. Teammates adopted them, and I mentored an intern on AI-assisted performance tooling."
+          },
+          {
+            "date": "Jul '24 - Present",
+            "description": "Worked on a data sharding service for Aurora database cluster groups, including query analysis features that show customers how their queries run across clusters."
+          },
+          {
+            "date": "Jul '24 - Present",
+            "description": "Shipped a security fix to PostgreSQL 14 through 18 and wrote its threat model."
+          },
+          {
+            "date": "Jul '24 - Present",
+            "description": "Developed SQL compatibility features for PostgreSQL 16 and 17, shipped end to end with back-ports to older release lines."
+          },
+          {
+            "date": "Jul '24 - Present",
+            "description": "Led a security audit of internal operations tooling with three teams."
+          },
+          {
+            "date": "Jul '24 - Present",
+            "description": "Joined the primary on-call rotation and served as build captain for releases."
+          },
+          {
+            "date": "Jul '24 - Present",
+            "description": "Joined the Babelfish for Aurora PostgreSQL team, which lets SQL Server applications run on Aurora PostgreSQL with few code changes."
+          },
+          {
+            "date": "Jul '24 - Present",
+            "description": "Automated AWS test environment setup (networking, compute, IAM and databases) in Python."
+          },
+          {
+            "date": "Jul '24 - Present",
+            "description": "Maintained Babelfish Compass, the open-source SQL Server migration assessment tool."
           }
         ]
       },
@@ -245,12 +281,20 @@
         "description" : "Led key initiatives such as REST API design and implementation, data migration, UI development, system transitions, API and process documentation, and on-boarding mentorship of new recruits, resulting in streamlined processes and increased operational efficiency.",
         "highlights": [
           {
-            "date": "2022",
-            "description": "Orchestrated 2 defect-free code releases through meticulous planning and execution, ensuring 100% on-time delivery and flawless production integration."
+            "date": "Jul '21 - Jul '22",
+            "description": "Led backend modernization of the Product Master platform, building Java and Spring Boot REST APIs on Oracle and migrating product records."
           },
           {
-            "date": "2021",
-            "description": "Mentored 3 new hires through personalized knowledge-transfer sessions and process documentation, reducing the Marketplace Engineering department's onboarding time by 40%."
+            "date": "Jul '21 - Jul '22",
+            "description": "Audited and fixed security vulnerabilities across four core backend services ahead of release cutovers."
+          },
+          {
+            "date": "Jul '21 - Jul '22",
+            "description": "Owned release planning and deployment for two on-time production launches with zero defects."
+          },
+          {
+            "date": "Jul '21 - Jul '22",
+            "description": "Mentored three new hires through architecture walkthroughs and code reviews, helping them onboard faster."
           }
         ]
       },
@@ -276,6 +320,18 @@
         "logo_url": "images/logos/akamai.png",
         "description" : "Developed and implemented scalable features for complex software systems, utilizing agile methodologies and collaborating with cross-functional teams to meet project objectives.",
         "highlights": [
+          {
+            "date": "Jul '19 - Jun '21",
+            "description": "Built a product pricing calculation API that replaced manual CSV workflows for operations teams."
+          },
+          {
+            "date": "Jul '19 - Jun '21",
+            "description": "Built a pricing export pipeline on the Product Catalog platform, giving enterprise customers on-demand pricing data."
+          },
+          {
+            "date": "Jul '19 - Jun '21",
+            "description": "Built Angular and TypeScript UI workflows that increased user engagement."
+          },
           {
             "date": "2020",
             "description": "Recognized by the Managing Director for displaying \"URGENCY & PERSISTENCE\" in my work contributions during Covid-19."

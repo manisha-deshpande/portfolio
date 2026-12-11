@@ -22,17 +22,20 @@
           {
             "name": "Java",
             "class": "devicon-java-plain",
-            "level": "95"
+            "level": "95",
+            "top": true
           },
           {
             "name": "Python",
             "class": "devicon-python-plain",
-            "level": "95"
+            "level": "95",
+            "top": true
           },
           {
             "name": "C",
             "class": "devicon-c-plain",
-            "level": "95"
+            "level": "95",
+            "top": true
           },
           {
             "name": "Javascript",
@@ -136,7 +139,8 @@
           {
             "name": "Agile (Scrum)",
             "class": "fa fa-users",
-            "level": "85"
+            "level": "85",
+            "top": true
           },
           {
             "name": "API Design",
@@ -156,7 +160,8 @@
           {
             "name": "TDD (Test)",
             "class": "fa fa-light fa-check-double",
-            "level": "80"
+            "level": "80",
+            "top": true
           }
         ],
         "AI": [
@@ -168,7 +173,8 @@
           {
             "name": "Agents",
             "class": "fa fa-robot",
-            "level": "85"
+            "level": "85",
+            "top": true
           },
           {
             "name": "LLMs",
@@ -185,7 +191,8 @@
           {
             "name": "PostgreSQL",
             "class": "devicon-postgresql-plain",
-            "level": "90"
+            "level": "90",
+            "top": true
           },
           {
             "name": "MySQL",
