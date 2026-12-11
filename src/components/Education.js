@@ -98,7 +98,7 @@ class Education extends Component {
           <VerticalTimeline>
             {works}
             <VerticalTimelineElement
-              contentStyle={{ display: "none" }}
+              contentStyle={{ visibility: "hidden" }}
               iconStyle={{
                 background: "#AE944F",
                 color: "#fff",

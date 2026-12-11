@@ -81,6 +81,27 @@ header {
 	color: #3CC26B;
 }
 
+/* Industry logos: light or dark version by theme, clipped to a circle */
+.theme-logo {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 50%;
+}
+
+.company-logo.theme-logo {
+	width: 60px;
+	height: 60px;
+}
+
+body[data-theme="dark"] .theme-logo-light {
+	display: none;
+}
+
+body:not([data-theme="dark"]) .theme-logo-dark {
+	display: none;
+}
+
 .language {
 	font-size: 25px;
 	background-color: #e9d5a1;

@@ -215,6 +215,8 @@
           "Linux",
           "AI Agent Skills"
         ],
+        "logo_url": "images/logos/aws.webp",
+        "logo_url_dark": "images/logos/aws-logo-dark-theme.png",
         "logo_icon": "devicon-amazonwebservices-plain",
         "description": "Backend and distributed systems engineer on Amazon Aurora relational databases. My work covers building data sharding services for database cluster groups, developing SQL compatibility features for PostgreSQL, including Babelfish for Aurora PostgreSQL, with 44 merged [open source](https://github.com/babelfish-for-postgresql/babelfish-for-postgresql) pull requests, and improving database performance. Day to day, I work in Scrum: sprint planning, backlog refinement, stand-ups, sprint reviews and retrospectives in Jira, plus code and design reviews, release validation, bug triage, on-call rotations, operational investigations, security reviews, and mentoring new engineers.",
         "highlights": [
@@ -278,6 +280,7 @@
           "Mentorship"
         ],
         "logo_url": "images/logos/akamai.png",
+        "logo_url_dark": "images/logos/akamai-logo-dark-theme.png",
         "description" : "Led key initiatives such as REST API design and implementation, data migration, UI development, system transitions, API and process documentation, and on-boarding mentorship of new recruits, resulting in streamlined processes and increased operational efficiency.",
         "highlights": [
           {
@@ -318,6 +321,7 @@
           "REST API Development"
         ],
         "logo_url": "images/logos/akamai.png",
+        "logo_url_dark": "images/logos/akamai-logo-dark-theme.png",
         "description" : "Developed and implemented scalable features for complex software systems, utilizing agile methodologies and collaborating with cross-functional teams to meet project objectives.",
         "highlights": [
           {
@@ -357,6 +361,7 @@
           "JIRA"
         ],
         "logo_url" : "images/logos/akamai.png",
+        "logo_url_dark" : "images/logos/akamai-logo-dark-theme.png",
         "description" : "Developed and documented features, APIs, SQL statements and user interfaces according to business specifications for product management and catalog systems.",
         "highlights" : []
       }

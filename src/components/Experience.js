@@ -6,6 +6,7 @@ import {
 import "react-vertical-timeline-component/style.min.css";
 import Badge from "react-bootstrap/Badge";
 import ExperienceDetailsModal from "./ExperienceDetailsModal";
+import ThemeLogo from "./ThemeLogo";
 
 class Experience extends Component {
   constructor(props) {
@@ -52,7 +53,7 @@ class Experience extends Component {
               color: "#fff",
               textAlign: "center",
             }}
-            icon={<a href={work.org_url} title="Click to visit org↗️" target="_blank">{work.logo_url ? <img src={work.logo_url} alt="Company Logo" style={{ width: "100%", height: "100%" }} /> : <i className={work.logo_icon} style={{ fontSize: "200%", color: "#fff" }}></i>}</a>}
+            icon={<a href={work.org_url} title="Click to visit org↗️" target="_blank">{work.logo_url ? <ThemeLogo light={work.logo_url} dark={work.logo_url_dark} /> :<i className={work.logo_icon} style={{ fontSize: "200%", color: "#fff" }}></i>}</a>}
             key={i}
             onTimelineElementClick={() => workDetailsModalShow(work)}
           >
@@ -97,7 +98,7 @@ class Experience extends Component {
           <VerticalTimeline>
             {works}
             <VerticalTimelineElement
-              contentStyle={{ display: "none" }}
+              contentStyle={{ visibility: "hidden" }}
               iconStyle={{
                 background: "#AE944F",
                 color: "#fff",

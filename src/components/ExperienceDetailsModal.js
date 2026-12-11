@@ -1,5 +1,6 @@
 import React, { Component } from "react";
 import { Modal, Container, Row, Col, Badge } from "react-bootstrap";
+import ThemeLogo from "./ThemeLogo";
 
 // Renders "[text](url)" as a link on that text only; everything else stays plain text.
 function renderWithLinks(text) {
@@ -30,6 +31,7 @@ class ExperienceDetailsModal extends Component {
       description = "",
       highlights = [],
       logo_url = "",
+      logo_url_dark = "",
       logo_icon = "",
       mainTech = [],
       technologies = [];
@@ -43,6 +45,7 @@ class ExperienceDetailsModal extends Component {
         description,
         highlights,
         logo_url,
+        logo_url_dark,
         logo_icon,
         mainTech,
         technologies,
@@ -62,12 +65,11 @@ class ExperienceDetailsModal extends Component {
             <Row>
               <Col xs={12} sm={2}>
                 {logo_url ? (
-                  <img
-                    src={logo_url}
+                  <ThemeLogo
+                    light={logo_url}
+                    dark={logo_url_dark}
                     alt={company}
                     className="company-logo rounded-circle"
-                    height="60"
-                    width="60"
                   />
                 ) : (
                   <i className={logo_icon} style={{ fontSize: "300%" }}></i>
